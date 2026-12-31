@@ -12,11 +12,11 @@
 
 | Document | Who it's for |
 | --- | --- |
-| [**User Guide**](docs/USER-GUIDE.md) | Anyone using the website — templates, editor, Story Invite, downloads |
-| [**Developer Guide**](docs/DEVELOPER-GUIDE.md) | Adding templates, languages, art; architecture; API reference |
-| [**Deployment Guide**](docs/DEPLOYMENT.md) | GitHub → Vercel, environment variables, custom domain, database |
-| [**Troubleshooting**](docs/TROUBLESHOOTING.md) | Common problems and fixes |
-| [**हिंदी गाइड**](docs/HINDI-GUIDE.md) | Quick start in Hindi for non-technical users |
+| Anyone using the website — templates, editor, Story Invite, downloads |
+| Adding templates, languages, art; architecture; API reference |
+| GitHub → Vercel, environment variables, custom domain, database |
+| Common problems and fixes |
+| Quick start in Hindi for non-technical users |
 
 ---
 
@@ -62,17 +62,6 @@ Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS 4 · Drizzle O
 
 ## 🗂 Project structure (short)
 
-```
-src/
-├─ app/            pages + API routes
-├─ components/     UI (Header, MegaMenu, editor/…)
-├─ lib/
-│  ├─ templates/   ← 70 templates · add yours in my-templates.ts
-│  ├─ design.ts    document model
-│  ├─ decor.ts     template building helpers
-│  ├─ languages.ts i18n-copy.ts ui-strings.ts   ← 13 languages
-│  └─ data.ts      storage (DB ↔ memory fallback)
-└─ public/art/     bundled illustrations
 ```
 
 Full tree and explanations in the [Developer Guide](docs/DEVELOPER-GUIDE.md).
